@@ -22,7 +22,7 @@ What information can be found in Tock / the IAA spreadsheet:
 
 Active or non-active status [Is the project active? What stage is the project in?]
 
-**IAA Spreadsheet: **
+**IAA Spreadsheet:**
 
 Who is the requesting agency? [i.e. who are we making this for?]
 
